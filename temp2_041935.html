@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Enhanced Card Layout with Header</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f0f0f0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 50px;
+        }
+
+        header {
+            width: 100%;
+            background-color: #111;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 1.2px;
+            cursor: default;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        nav ul li {
+            font-size: 16px;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li:hover {
+            color: #e63946;
+    
+        }
+
+        .login-btn {
+            background-color: #e63946;
+            border: none;
+            padding: 8px 18px;
+            border-radius: 20px;
+            color: white;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+
+        .login-btn:hover {
+            background-color: #b92a36;
+        }
+        .card-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            width: 100%;
+            max-width: 1200px;
+            padding: 0 20px 50px;
+        }
+
+        .card {
+            height: 300px;
+            width: 300px;
+            background-color: white;
+            border: 3px solid black;
+            border-radius: 15px;
+            padding: 20px;
+            transition: transform 0.4s ease, background-color 0.4s ease, box-shadow 0.4s ease, color 0.4s ease;
+            color: white;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card1:hover {
+        color: black;
+        }
+
+        .card2:hover,
+        .card3:hover {
+            color: black;
+        }
+
+        h1 {
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">Atharv Maurya</div>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Services</li>
+                <li>Contact</li>
+                <li><button class="login-btn">Login</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="card-container">
+        <div class="card card1">
+            <h1>Atharv Maurya</h1>
+            <p>Full Stack Developer passionate about UI/UX and animations. Hover to see magic!</p>
+        </div>
+
+        <div class="card card2">
+            <h1>Creative Design</h1>
+            <p>Modern, clean, and responsive layouts with interactive features.</p>
+        </div>
+
+        <div class="card card3">
+            <h1>Contact Me</h1>
+            <p>Let's collaborate and build something amazing together.</p>
+        </div>
+    </div>
+</body>
+
+</html>
